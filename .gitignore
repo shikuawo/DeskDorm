@@ -1,0 +1,20 @@
+# Godot 的导入缓存
+.godot/
+
+# 动作图很大，不进仓库，在发布页的包里
+pets/*/sprites_*/
+
+# 管理器：编译出来的程序、运行时自己写的状态和日志
+manager/*.exe
+manager/hub_*.ini
+manager/hub_*.log
+manager/hub_open.req*
+
+# 本机的设定、key、存档本来就不在这里，防万一
+brain*.cfg
+*_diary.json
+brain_history.json
+brain_memory.json
+*.log
+*.bak*
+.export-stamp

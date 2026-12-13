@@ -1,0 +1,40 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="小克"
+config/icon="res://icon.png"
+config/windows_native_icon="res://icon.ico"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+run/max_fps=30
+boot_splash/bg_color=Color(0, 0, 0, 0)
+boot_splash/show_image=false
+
+[display]
+
+window/size/viewport_width=600
+window/size/viewport_height=838
+window/size/resizable=false
+window/size/borderless=true
+window/size/always_on_top=true
+window/size/transparent=true
+window/per_pixel_transparency/allowed=true
+window/energy_saving/keep_screen_on=false
+window/subwindows/embed_subwindows=false
+
+[importer_defaults]
+
+texture={
+"compress/high_quality": true,
+"compress/mode": 2,
+"mipmaps/generate": false
+}
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=1
+viewport/transparent_background=true
